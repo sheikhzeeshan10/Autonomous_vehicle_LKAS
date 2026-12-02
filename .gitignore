@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Private project data
+data/
+*.png
+*.jpg
+*.jpeg
+
+# Model artifacts / local experiments
+checkpoints/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
